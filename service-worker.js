@@ -1,8 +1,8 @@
 // Atualizar CACHE a cada nova edição publicada.
 const scope = self.registration.scope;
-const CACHE = "rhythmic-geometry:" + scope + ":v1";
+const CACHE = "rhythmic-geometry:" + scope + ":v2-visual-v5";
 const shell = new URL("index.html",scope).href;
-const paths = ["index.html","canvas-runtime.js","sketch.js","app.js","manifest.webmanifest",
+const paths = ["index.html","canvas-runtime.js","sketch.js?v=visual-v5","app.js","manifest.webmanifest",
   "icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png"];
 const assets = new Set(paths.map(path=>new URL(path,scope).href));
 self.addEventListener("install",event=>{
