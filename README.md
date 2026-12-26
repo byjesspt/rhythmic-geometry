@@ -3,6 +3,10 @@ Interactive audiovisual polyrhythm laboratory
 
 Obra audiovisual interativa: polirritmia, síntese sonora e geometria generativa.
 
+## ▶ [ABRIR A APLICAÇÃO](https://byjesspt.github.io/rhythmic-geometry/)
+
+Abre no navegador, onde podes experimentar a obra e instalar a PWA.
+
 ## Desenvolvimento
 
 O sketch.js original pode ser editado diretamente no p5.js Web Editor. Na versão PWA, canvas-runtime.js implementa as funções Canvas 2D utilizadas por este sketch sem depender de bibliotecas externas. Para experimentar localmente, abrir um servidor estático neste diretório (por exemplo, python3 -m http.server 8080) e aceder a http://localhost:8080.
