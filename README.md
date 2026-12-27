@@ -1,6 +1,6 @@
 # Rhythmic Geometry
 
-**Polirritmia, síntese sonora e geometria generativa — Jéssica Peixoto**
+**Polirritmia, síntese sonora e geometria generativa — Jess**
 
 *Obra audiovisual interativa · Investigação artística · 2026*
 
@@ -112,7 +112,7 @@ Para republicar no GitHub Pages, mantém os ficheiros na raiz, incluindo `.nojek
 
 ## Sobre a autora
 
-**Jéssica Peixoto** · Percussionista e artista, com formação em criação artística contemporânea.
+**Jess** · Percussionista e artista, com formação em criação artística contemporânea.
 
 Rhythmic Geometry cruza a prática musical e a exploração da linguagem visual generativa, com particular interesse pela relação entre ritmo, estrutura, movimento e perceção.
 
@@ -124,7 +124,7 @@ Rhythmic Geometry is an interactive audiovisual artwork exploring polyrhythm, so
 
 ## Autoria e direitos de utilização
 
-**© 2026 Jéssica Peixoto. Todos os direitos reservados / All rights reserved.**
+**© 2026 Jess. Todos os direitos reservados / All rights reserved.**
 
 A obra encontra-se publicamente disponível para consulta, experimentação pessoal e documentação do projeto. Esta disponibilização não constitui uma licença de código aberto nem uma autorização geral de reprodução, adaptação, redistribuição, exploração comercial ou apresentação pública da obra.
 

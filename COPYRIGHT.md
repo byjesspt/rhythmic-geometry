@@ -1,8 +1,8 @@
 # Autoria e direitos de utilização / Copyright
 
-**Rhythmic Geometry — Jéssica Peixoto, 2026**
+**Rhythmic Geometry — Jess, 2026**
 
-© 2026 Jéssica Peixoto. Todos os direitos reservados / All rights reserved.
+© 2026 Jess. Todos os direitos reservados / All rights reserved.
 
 A conceção artística e os elementos originais da obra, incluindo os materiais visuais, sonoros, textuais e o código na medida em que os respetivos direitos pertençam à autora, são disponibilizados para consulta, experimentação pessoal e documentação do projeto.
 
